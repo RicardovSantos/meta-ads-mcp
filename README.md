@@ -12,6 +12,12 @@ Servidor [MCP](https://modelcontextprotocol.io) que dá ao Claude (ou a qualquer
 
 > **Atenção:** anúncios gastam dinheiro. Leia o [SECURITY.md](SECURITY.md) antes de usar com contas reais.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Analisar campanhas no Gerenciador de Anúncios é lento, e um clique errado liga um gasto. | Leitura e ranking dos anúncios pela conversa. Tudo que é criado nasce pausado; ligar ou mudar orçamento passa por prévia, com teto diário. |
+
 ## O que faz (27 ferramentas)
 
 - **Lê:** contas, campanhas, conjuntos, anúncios, detalhe e motivos de reprovação, desempenho (gasto, alcance, cliques, CTR, CPC, CPM, leads, conversas de WhatsApp, compras e custo de cada), por dia, por idade/sexo/plataforma/posicionamento/região, ranking de anúncios e a pontuação de qualidade, engajamento e conversão da Meta.
